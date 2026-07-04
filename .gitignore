@@ -1,0 +1,18 @@
+# envs
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# data + heavy artifacts (all reproducible)
+data/
+models/
+
+# private build + personal files
+PROMPT.md
+CLAUDE.md
+RESUME.md
+
+# os
+.DS_Store
